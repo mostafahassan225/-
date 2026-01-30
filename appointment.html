@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <title>حجز موعد | رشاقتي</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <link href="img/icon.png" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+        /* إصلاح اتجاه السهم في القائمة المنسدلة للعربي */
+        .form-select {
+            background-position: left 0.75rem center !important;
+            padding-left: 2.25rem !important;
+            padding-right: 0.75rem !important;
+        }
+        .navbar-nav .nav-link { font-weight: 600; }
+        /* ضبط المسافات للأيقونات */
+        .ms-2 { margin-left: 0.5rem !important; margin-right: 0 !important; }
+        .breadcrumb-item + .breadcrumb-item::before { padding-left: 0.5rem; }
+    </style>
+</head>
+
+<body>
+
+<div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary"></div>
+</div>
+
+<nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-4 px-4 px-lg-5 shadow-sm">
+    <a href="index.html" class="navbar-brand d-lg-none">
+        <h1 class="m-0 text-primary">رشاقتي</h1>
+    </a>
+    
+    <div class="d-none d-lg-flex w-25">
+        <a href="https://api.whatsapp.com/send?phone=+201212378358" class="btn btn-outline-primary px-3 rounded-pill">
+            <i class="fab fa-whatsapp ms-1"></i> تواصل معنا
+        </a>
+    </div>
+
+    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav mx-auto bg-light py-3 py-lg-0 px-3 rounded">
+            <a href="index.html" class="nav-item nav-link">الرئيسية</a>
+            <a href="about.html" class="nav-item nav-link">من نحن</a>
+            <a href="service.html" class="nav-item nav-link">خدماتنا</a>
+            <div class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">الصفحات</a>
+                <div class="dropdown-menu bg-light border-0 m-0">
+                    <a href="appointment.html" class="dropdown-item active">حجز موعد</a>
+                    <a href="team.html" class="dropdown-item">أعضاء الفريق</a>
+                    <a href="testimonial.html" class="dropdown-item">آراء العملاء</a>
+                </div>
+            </div>
+            <a href="contact.html" class="nav-item nav-link">تواصل معنا</a>
+        </div>
+    </div>
+
+    <div class="d-none d-lg-block w-25 text-end">
+        <a href="appointment.html" class="btn btn-primary px-4 rounded-pill">حجز موعد</a>
+    </div>
+</nav>
+
+<div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5 text-center">
+        <h1 class="display-3 mb-3 animated slideInDown">حجز موعد</h1>
+        <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center bg-transparent mb-0">
+                    <li class="breadcrumb-item"><a class="text-white" href="index.html">الرئيسية</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">حجز موعد</li>
+                </ol>
+        </nav>
+    </div>
+</div>
+
+<div class="container-fluid py-5">
+    <div class="container">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <p class="text-primary text-uppercase mb-2">حجز سريع</p>
+            <h1 class="display-5">حدد موعدكِ الآن</h1>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="bg-light rounded p-5 shadow-sm wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="text-center mb-4">
+                        <h4 class="mb-2">اتصلي الآن واحصلي على خصم <span class="text-primary">20%</span></h4>
+                        <h2 class="text-primary" dir="ltr">+20 121 237 8358</h2>
+                    </div>
+
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="mb-2">الخدمة المطلوبة</label>
+                                <select class="form-select border-0" style="height: 55px;">
+                                    <option selected disabled>اختر الخدمة...</option>
+                                    <option>شفط الدهون</option>
+                                    <option>تنسيق القوام</option>
+                                    <option>جراحة التجميل</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="mb-2">الطبيب المختص</label>
+                                <select class="form-select border-0" style="height: 55px;">
+                                    <option selected disabled>اختر الطبيب...</option>
+                                    <option>د. مصطفى حسن</option>
+                                    <option>د. ملك محمد</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control border-0" placeholder="اسمك بالكامل" style="height: 55px;">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control border-0" placeholder="بريدك الإلكتروني" style="height: 55px;">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="date" class="form-control border-0" style="height: 55px;">
+                            </div>
+                            <div class="col-md-6">
+                                <input type="time" class="form-control border-0" style="height: 55px;">
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button class="btn btn-primary w-100 py-3 rounded-pill shadow" type="submit">تأكيد حجز الموعد</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6">
+                <h1 class="text-white mb-4"><i class="fa fa-heart-pulse ms-3"></i>رشاقتي</h1>
+                <p>نقدم أفضل خدمات الجراحة التجميلية وتنسيق القوام بأحدث التقنيات الطبية لضمان أفضل النتائج.</p>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-4">العنوان</h4>
+                <p><i class="fa fa-map-marker-alt ms-3"></i>القاهرة – مدينة نصر</p>
+                <p><i class="fa fa-phone-alt ms-3"></i>01212378358</p>
+                <p><i class="fa fa-envelope ms-3"></i>info@rashaqaty.com</p>
+            </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4"> الروابط</h4>
+                    <a class="btn btn-link" href="">نبذة عنا</a>
+                    <a class="btn btn-link" href=""> اتصل بنا</a>
+                    <a class="btn btn-link" href="">خدماتنا</a>
+                    <a class="btn btn-link" href="">الشروط والاحكام</a>
+                    <a class="btn btn-link" href="">الدعم</a>
+                </div>
+            <div class="col-lg-3 col-md-6 text-center">
+        </div>
+    </div>
+    <div class="container-fluid copyright">
+        <div class="container text-center py-3 border-top border-secondary">
+            &copy; <a class="text-primary" href="#">رشاقتي</a> | جميع الحقوق محفوظة 2026
+        </div>
+    </div>
+</div>
+
+<a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top rounded-circle"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
